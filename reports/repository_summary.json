@@ -1,0 +1,18 @@
+{
+  "git_commit": "unknown",
+  "repository_hash": "d1c126e619ac",
+  "scan_timestamp": "2026-05-31T16:38:04Z",
+  "analyzer_version": "2.0.0",
+  "quality_score": 58.5,
+  "total_python_files": 50,
+  "total_lines_of_code": 4125,
+  "total_findings": 20,
+  "critical_findings": 0,
+  "high_findings": 1,
+  "medium_findings": 18,
+  "low_findings": 1,
+  "files_scanned": 50,
+  "files_failed": 0,
+  "syntax_errors": 0,
+  "scan_duration_seconds": 0.24
+}

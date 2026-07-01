@@ -1,0 +1,718 @@
+{
+  "generated_at": "2026-05-31T03:33:06Z",
+  "total_patches": 55,
+  "passed": 55,
+  "failed": 0,
+  "passed_with_warnings": 0,
+  "safe_to_apply": true,
+  "results": [
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_000_56a4e888.patch",
+      "finding_id": "patch_000_56a4e888",
+      "category": "56a4e888.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_001_a259a852.patch",
+      "finding_id": "patch_001_a259a852",
+      "category": "a259a852.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_002_9c633d2b.patch",
+      "finding_id": "patch_002_9c633d2b",
+      "category": "9c633d2b.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_003_97074f84.patch",
+      "finding_id": "patch_003_97074f84",
+      "category": "97074f84.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_004_ab3182a5.patch",
+      "finding_id": "patch_004_ab3182a5",
+      "category": "ab3182a5.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_005_e9964f13.patch",
+      "finding_id": "patch_005_e9964f13",
+      "category": "e9964f13.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_006_9098b91a.patch",
+      "finding_id": "patch_006_9098b91a",
+      "category": "9098b91a.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_007_7ec06c89.patch",
+      "finding_id": "patch_007_7ec06c89",
+      "category": "7ec06c89.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_008_260b15f8.patch",
+      "finding_id": "patch_008_260b15f8",
+      "category": "260b15f8.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_009_77c7b284.patch",
+      "finding_id": "patch_009_77c7b284",
+      "category": "77c7b284.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_010_f8db5674.patch",
+      "finding_id": "patch_010_f8db5674",
+      "category": "f8db5674.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_011_eee2c463.patch",
+      "finding_id": "patch_011_eee2c463",
+      "category": "eee2c463.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_012_8af75dab.patch",
+      "finding_id": "patch_012_8af75dab",
+      "category": "8af75dab.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_013_6701eb27.patch",
+      "finding_id": "patch_013_6701eb27",
+      "category": "6701eb27.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_014_117b2395.patch",
+      "finding_id": "patch_014_117b2395",
+      "category": "117b2395.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_015_b89bb3b4.patch",
+      "finding_id": "patch_015_b89bb3b4",
+      "category": "b89bb3b4.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_016_4f673209.patch",
+      "finding_id": "patch_016_4f673209",
+      "category": "4f673209.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_017_e1f05535.patch",
+      "finding_id": "patch_017_e1f05535",
+      "category": "e1f05535.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_018_8afc589d.patch",
+      "finding_id": "patch_018_8afc589d",
+      "category": "8afc589d.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_019_a8eb3928.patch",
+      "finding_id": "patch_019_a8eb3928",
+      "category": "a8eb3928.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_020_33ee73e4.patch",
+      "finding_id": "patch_020_33ee73e4",
+      "category": "33ee73e4.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_021_69644df7.patch",
+      "finding_id": "patch_021_69644df7",
+      "category": "69644df7.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_022_d5c66ab8.patch",
+      "finding_id": "patch_022_d5c66ab8",
+      "category": "d5c66ab8.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_023_35fe7270.patch",
+      "finding_id": "patch_023_35fe7270",
+      "category": "35fe7270.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_024_ebe48c16.patch",
+      "finding_id": "patch_024_ebe48c16",
+      "category": "ebe48c16.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_025_e70a8c62.patch",
+      "finding_id": "patch_025_e70a8c62",
+      "category": "e70a8c62.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_026_7778ae47.patch",
+      "finding_id": "patch_026_7778ae47",
+      "category": "7778ae47.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_027_bf6d18e3.patch",
+      "finding_id": "patch_027_bf6d18e3",
+      "category": "bf6d18e3.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_028_f5ae3bdc.patch",
+      "finding_id": "patch_028_f5ae3bdc",
+      "category": "f5ae3bdc.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_029_7d1d1f5b.patch",
+      "finding_id": "patch_029_7d1d1f5b",
+      "category": "7d1d1f5b.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_030_1c55fa7d.patch",
+      "finding_id": "patch_030_1c55fa7d",
+      "category": "1c55fa7d.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_031_33d90125.patch",
+      "finding_id": "patch_031_33d90125",
+      "category": "33d90125.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_032_ac74fde2.patch",
+      "finding_id": "patch_032_ac74fde2",
+      "category": "ac74fde2.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_033_8fc7426f.patch",
+      "finding_id": "patch_033_8fc7426f",
+      "category": "8fc7426f.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_034_b8873fb7.patch",
+      "finding_id": "patch_034_b8873fb7",
+      "category": "b8873fb7.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 9,
+      "tests_passed_before": 11,
+      "tests_passed_after": 9,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_035_5056adfe.patch",
+      "finding_id": "patch_035_5056adfe",
+      "category": "5056adfe.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_036_c51af242.patch",
+      "finding_id": "patch_036_c51af242",
+      "category": "c51af242.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_037_f1943cff.patch",
+      "finding_id": "patch_037_f1943cff",
+      "category": "f1943cff.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 8,
+      "tests_passed_before": 11,
+      "tests_passed_after": 8,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_038_f7ed589a.patch",
+      "finding_id": "patch_038_f7ed589a",
+      "category": "f7ed589a.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_039_0729abea.patch",
+      "finding_id": "patch_039_0729abea",
+      "category": "0729abea.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_040_e20f2cda.patch",
+      "finding_id": "patch_040_e20f2cda",
+      "category": "e20f2cda.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_041_f6951e98.patch",
+      "finding_id": "patch_041_f6951e98",
+      "category": "f6951e98.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_042_46a496fe.patch",
+      "finding_id": "patch_042_46a496fe",
+      "category": "46a496fe.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_043_bcd1f94a.patch",
+      "finding_id": "patch_043_bcd1f94a",
+      "category": "bcd1f94a.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_044_57b66af2.patch",
+      "finding_id": "patch_044_57b66af2",
+      "category": "57b66af2.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_045_49a6425a.patch",
+      "finding_id": "patch_045_49a6425a",
+      "category": "49a6425a.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_046_f015380b.patch",
+      "finding_id": "patch_046_f015380b",
+      "category": "f015380b.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_047_11399e01.patch",
+      "finding_id": "patch_047_11399e01",
+      "category": "11399e01.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_048_d28a904e.patch",
+      "finding_id": "patch_048_d28a904e",
+      "category": "d28a904e.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_049_0f41ea78.patch",
+      "finding_id": "patch_049_0f41ea78",
+      "category": "0f41ea78.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_050_3e2da813.patch",
+      "finding_id": "patch_050_3e2da813",
+      "category": "3e2da813.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_051_ed19b793.patch",
+      "finding_id": "patch_051_ed19b793",
+      "category": "ed19b793.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_052_a58b1095.patch",
+      "finding_id": "patch_052_a58b1095",
+      "category": "a58b1095.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 8,
+      "tests_passed_before": 11,
+      "tests_passed_after": 8,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_053_0fbcad0a.patch",
+      "finding_id": "patch_053_0fbcad0a",
+      "category": "0fbcad0a.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    },
+    {
+      "patch_file": "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_054_103e3f38.patch",
+      "finding_id": "patch_054_103e3f38",
+      "category": "103e3f38.patch",
+      "status": "passed",
+      "tests_before": 11,
+      "tests_after": 11,
+      "tests_passed_before": 11,
+      "tests_passed_after": 11,
+      "errors": [
+        "Test errors increased from 0 to 1"
+      ],
+      "warnings": []
+    }
+  ]
+}

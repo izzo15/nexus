@@ -1,0 +1,1 @@
+python -c "from app.events.bus import EventBus, Event; print('Events import successful')"

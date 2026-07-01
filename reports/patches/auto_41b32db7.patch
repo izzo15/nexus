@@ -1,0 +1,6 @@
+--- a/app\api\v1\dashboard.py
++++ b/app\api\v1\dashboard.py
+@@ -50 +50,2 @@
+-    except Exception:
++    except (ValueError, ConnectionError, TimeoutError) as e:
++        logger.error(f"Error in app\api\v1\dashboard.py: {e}", exc_info=True)

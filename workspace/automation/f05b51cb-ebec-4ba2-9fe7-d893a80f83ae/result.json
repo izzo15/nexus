@@ -1,0 +1,1 @@
+{"task_id": "f05b51cb-ebec-4ba2-9fe7-d893a80f83ae", "description": "Log cleanup: Write a bash script to delete log files older than 7 days", "crew_result": {"task_type": "automation_lite", "task_description": "Log cleanup: Write a bash script to delete log files older than 7 days", "crew_result": "Crew failed: OPENAI_API_KEY is required", "error": "OPENAI_API_KEY is required"}}

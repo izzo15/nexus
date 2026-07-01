@@ -1,0 +1,1 @@
+cd /Users/izzo/Documents/nexus && python test_imports.py

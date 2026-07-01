@@ -1,0 +1,6 @@
+--- a/app\workers\data_analysis_worker.py
++++ b/app\workers\data_analysis_worker.py
+@@ -59 +59,2 @@
+-    except Exception as e:
++    except (ValueError, ConnectionError, TimeoutError) as e:
++        logger.error(f"Error in app\workers\data_analysis_worker.py: {e}", exc_info=True)

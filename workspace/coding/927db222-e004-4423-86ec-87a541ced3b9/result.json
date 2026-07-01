@@ -1,0 +1,1 @@
+{"task_id": "927db222-e004-4423-86ec-87a541ced3b9", "description": "fibonacci: write a fibonacci function", "result": {"task_type": "coding", "task_description": "fibonacci: write a fibonacci function", "crew_result": "Crew failed: Failed to connect to OpenAI API: Request timed out.", "error": "Failed to connect to OpenAI API: Request timed out."}}

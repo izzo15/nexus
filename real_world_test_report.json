@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-06-12T07:14:02.790549",
+  "tests": {
+    "chat": {
+      "test": "chat",
+      "results": [
+        {
+          "message": "Hello, who are you?",
+          "intent": "chat",
+          "llm_response": "I'm an artificial intelligence designed to assist and provide information on various topics. I can answer questions, offer suggestions, and engage in conversation to help with any inquiries or tasks you may have. How can I help you today?",
+          "elapsed": 4.602532625198364,
+          "success": true
+        },
+        {
+          "message": "Write a one-line Python function to add two numbers",
+          "intent": "chat",
+          "llm_response": "```python\ndef add_numbers(a, b): return a + b\n```\n\nExample usage: `print(add_numbers(5, 7))` outputs `12`.",
+          "elapsed": 3.6125402450561523,
+          "success": true
+        },
+        {
+          "message": "What is the capital of France?",
+          "intent": "chat",
+          "llm_response": "The capital of France is Paris.",
+          "elapsed": 3.051877498626709,
+          "success": true
+        },
+        {
+          "message": "Explain the concept of recursion in two sentences",
+          "intent": "chat",
+          "llm_response": "Recursion is a programming technique where a function calls itself repeatedly until it reaches a base case that stops the recursion, allowing the function to return values back up the call stack. This self-referential approach enables recursive functions to solve problems that have a repetitive structure or can be broken down into smaller instances of themselves.",
+          "elapsed": 4.188436269760132,
+          "success": true
+        }
+      ]
+    },
+    "fibonacci": {
+      "success": false,
+      "task_id": "a84b00f5-838f-43b5-a172-763fcfc77379",
+      "title": "Fibonacci function",
+      "worker_type": "coding_worker",
+      "status": "pending",
+      "result": null,
+      "elapsed": 300.66707134246826
+    },
+    "research": {
+      "success": false,
+      "task_id": "33abc8a7-f2bb-41c4-bad0-552546f060f0",
+      "title": "Python basics",
+      "worker_type": "research_worker",
+      "status": "pending",
+      "result": null,
+      "elapsed": 300.4965488910675
+    },
+    "automation": {
+      "success": false,
+      "task_id": "43f06081-b3c5-411e-956a-75d387727b0a",
+      "title": "Log cleanup",
+      "worker_type": "automation_worker",
+      "status": "pending",
+      "result": null,
+      "elapsed": 300.57498002052307
+    },
+    "lite_crew_test": {
+      "success": false,
+      "task_id": "d25ab296-7db1-4bb1-8196-572e3fdef14f",
+      "title": "health check endpoint",
+      "worker_type": "coding_worker",
+      "status": "pending",
+      "result": null,
+      "elapsed": 300.5424008369446
+    }
+  },
+  "recommendations": [
+    "Health score stable; may need more innovation cycles or manual refactors.",
+    "Coding worker output not validated \u2013 check CrewAI prompts and file saving.",
+    "Research worker produced insufficient content \u2013 consider adjusting agent prompts or model.",
+    "Automation worker did not create expected artifacts \u2013 review task runner and sandbox permissions."
+  ],
+  "validation": {
+    "fibonacci_correct": false,
+    "research_meaningful": false,
+    "automation_sensible": false
+  },
+  "initial_health_score": null,
+  "scheduler_status": "unknown",
+  "final_health_score": null
+}

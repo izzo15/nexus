@@ -1,0 +1,6 @@
+--- a/app\self_improvement\verifier.py
++++ b/app\self_improvement\verifier.py
+@@ -172 +172,2 @@
+-    except Exception:
++    except (ValueError, ConnectionError, TimeoutError) as e:
++        logger.error(f"Error in app\self_improvement\verifier.py: {e}", exc_info=True)

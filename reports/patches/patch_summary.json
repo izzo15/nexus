@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-05-31T12:36:45Z",
+  "total_patches": 25,
+  "patch_files": [
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_000_8fe3908b.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_001_49a5e812.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_002_b15c17e1.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_003_61fbf6e5.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_004_74076e97.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_005_532086bf.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_006_035a32cd.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_007_c0700eea.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_008_708fe7fe.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_009_b58c152d.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_010_1d6126aa.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_011_40bc29bc.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_012_156521c8.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_013_68fc07b1.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_014_b1eaf09c.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_015_235ae1cb.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_016_4a1deb64.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_017_7b1b1283.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_018_0c6026d5.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_019_420b48db.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_020_0ffe2144.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_021_f25551d1.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_022_e95866bc.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_023_15d72185.patch",
+    "C:\\Users\\izzo\\Documents\\nexus\\reports\\patches\\patch_024_92017524.patch"
+  ],
+  "task_files": [],
+  "patches": [
+    {
+      "finding_id": "8fe3908b",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\main.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_main.py"
+    },
+    {
+      "finding_id": "49a5e812",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\api\\routes.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_routes.py"
+    },
+    {
+      "finding_id": "b15c17e1",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\core\\crew.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_crew.py"
+    },
+    {
+      "finding_id": "61fbf6e5",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\core\\memory.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_memory.py"
+    },
+    {
+      "finding_id": "74076e97",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\core\\personality.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_personality.py"
+    },
+    {
+      "finding_id": "532086bf",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\core\\tts.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_tts.py"
+    },
+    {
+      "finding_id": "035a32cd",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\crews\\automation.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_automation.py"
+    },
+    {
+      "finding_id": "c0700eea",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\crews\\coding.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_coding.py"
+    },
+    {
+      "finding_id": "708fe7fe",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\crews\\data_analysis.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_data_analysis.py"
+    },
+    {
+      "finding_id": "b58c152d",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\crews\\research.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_research.py"
+    },
+    {
+      "finding_id": "1d6126aa",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\events\\bus.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_bus.py"
+    },
+    {
+      "finding_id": "40bc29bc",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\models\\task.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_task.py"
+    },
+    {
+      "finding_id": "156521c8",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\utils\\helpers.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_helpers.py"
+    },
+    {
+      "finding_id": "68fc07b1",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\utils\\queue.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_queue.py"
+    },
+    {
+      "finding_id": "b1eaf09c",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\workers\\automation_worker.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_automation_worker.py"
+    },
+    {
+      "finding_id": "235ae1cb",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\workers\\chat_worker.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_chat_worker.py"
+    },
+    {
+      "finding_id": "4a1deb64",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\workers\\coding_worker.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_coding_worker.py"
+    },
+    {
+      "finding_id": "7b1b1283",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\workers\\data_analysis_worker.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_data_analysis_worker.py"
+    },
+    {
+      "finding_id": "0c6026d5",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\workers\\memory_worker.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_memory_worker.py"
+    },
+    {
+      "finding_id": "420b48db",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\workers\\research_worker.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_research_worker.py"
+    },
+    {
+      "finding_id": "0ffe2144",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\workers\\task_runner.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_task_runner.py"
+    },
+    {
+      "finding_id": "f25551d1",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\workers\\voice_worker.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_voice_worker.py"
+    },
+    {
+      "finding_id": "e95866bc",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\api\\v1\\chat.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_chat.py"
+    },
+    {
+      "finding_id": "15d72185",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\api\\v1\\tasks.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_tasks.py"
+    },
+    {
+      "finding_id": "92017524",
+      "category": "missing_tests",
+      "severity": "medium",
+      "confidence": 0.8,
+      "file_path": "app\\api\\v1\\tts.py",
+      "type": "test_scaffold",
+      "summary": "Create test file: tests/test_tts.py"
+    }
+  ]
+}

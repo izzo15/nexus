@@ -1,0 +1,76 @@
+{
+  "coding_worker": {
+    "lite_keywords": [
+      "health",
+      "ping",
+      "status",
+      "basic",
+      "simple",
+      "echo",
+      "hello"
+    ],
+    "full_keywords": [
+      "complex",
+      "algorithm",
+      "optimize",
+      "refactor",
+      "fibonacci",
+      "design",
+      "system",
+      "architecture"
+    ],
+    "lite_crew_type": "coding_lite",
+    "full_crew_type": "coding",
+    "lite_agents": 2,
+    "full_agents": 7
+  },
+  "automation_worker": {
+    "lite_keywords": [
+      "cleanup",
+      "log",
+      "archive",
+      "delete",
+      "purge"
+    ],
+    "lite_crew_type": "automation_lite",
+    "full_crew_type": "automation",
+    "lite_agents": 1,
+    "full_agents": 4
+  },
+  "data_analysis_worker": {
+    "lite_keywords": [
+      "summary",
+      "quick",
+      "overview",
+      "basic stats"
+    ],
+    "lite_crew_type": "data_analysis_lite",
+    "full_crew_type": "data_analysis",
+    "lite_agents": 2,
+    "full_agents": 4
+  },
+  "research_worker": {
+    "lite_keywords": [
+      "definition",
+      "what is",
+      "quick summary",
+      "brief"
+    ],
+    "lite_crew_type": "research_lite",
+    "full_crew_type": "research",
+    "lite_agents": 2,
+    "full_agents": 4
+  },
+  "innovation_worker": {
+    "lite_keywords": [
+      "quick",
+      "simple",
+      "basic",
+      "fact-check"
+    ],
+    "lite_crew_type": "innovation",
+    "full_crew_type": "innovation",
+    "lite_agents": 4,
+    "full_agents": 4
+  }
+}

@@ -1,0 +1,6 @@
+--- a/app\self_improvement\analyzer.py
++++ b/app\self_improvement\analyzer.py
+@@ -47 +47,2 @@
+-    except Exception:
++    except (ValueError, ConnectionError, TimeoutError) as e:
++        logger.error(f"Error in app\self_improvement\analyzer.py: {e}", exc_info=True)

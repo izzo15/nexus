@@ -1,0 +1,6 @@
+--- a/app\workers\shadow_tracer.py
++++ b/app\workers\shadow_tracer.py
+@@ -135 +135,2 @@
+-    except Exception:
++    except (ValueError, ConnectionError, TimeoutError) as e:
++        logger.error(f"Error in app\workers\shadow_tracer.py: {e}", exc_info=True)

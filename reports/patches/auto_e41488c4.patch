@@ -1,0 +1,6 @@
+--- a/app\workers\coding_worker.py
++++ b/app\workers\coding_worker.py
+@@ -100 +100,2 @@
+-    except Exception as e:
++    except (ValueError, ConnectionError, TimeoutError) as e:
++        logger.error(f"Error in app\workers\coding_worker.py: {e}", exc_info=True)

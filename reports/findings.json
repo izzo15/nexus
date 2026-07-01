@@ -1,0 +1,202 @@
+[
+  {
+    "id": "88be4ea7",
+    "category": "architecture",
+    "severity": "high",
+    "confidence": 0.85,
+    "file_path": "app\\self_improvement\\verifier.py",
+    "line_number": 78,
+    "description": "Function 'apply_patch_manually' has cyclomatic complexity 36 (threshold: 25).",
+    "recommendation": "Refactor 'apply_patch_manually' into smaller functions with single responsibilities."
+  },
+  {
+    "id": "0dfaa630",
+    "category": "large_file",
+    "severity": "medium",
+    "confidence": 0.9,
+    "file_path": "app\\self_improvement\\patcher.py",
+    "line_number": 347,
+    "description": "File has 347 lines (threshold: 300). Consider splitting into modules.",
+    "recommendation": "Split patcher.py into smaller modules with single responsibilities."
+  },
+  {
+    "id": "c1eda566",
+    "category": "large_file",
+    "severity": "medium",
+    "confidence": 0.9,
+    "file_path": "app\\self_improvement\\verifier.py",
+    "line_number": 306,
+    "description": "File has 306 lines (threshold: 300). Consider splitting into modules.",
+    "recommendation": "Split verifier.py into smaller modules with single responsibilities."
+  },
+  {
+    "id": "0c6dd55d",
+    "category": "exception_handling",
+    "severity": "medium",
+    "confidence": 0.85,
+    "file_path": "app\\self_improvement\\analyzer.py",
+    "line_number": 47,
+    "description": "Broad 'except Exception' block. Consider catching specific types.",
+    "recommendation": "Use specific exception types like `ValueError`, `ConnectionError`, etc."
+  },
+  {
+    "id": "8c6783e2",
+    "category": "exception_handling",
+    "severity": "medium",
+    "confidence": 0.85,
+    "file_path": "app\\self_improvement\\patcher.py",
+    "line_number": 31,
+    "description": "Broad 'except Exception' block. Consider catching specific types.",
+    "recommendation": "Use specific exception types like `ValueError`, `ConnectionError`, etc."
+  },
+  {
+    "id": "2856403d",
+    "category": "exception_handling",
+    "severity": "medium",
+    "confidence": 0.85,
+    "file_path": "app\\self_improvement\\verifier.py",
+    "line_number": 144,
+    "description": "Broad 'except Exception' block. Consider catching specific types.",
+    "recommendation": "Use specific exception types like `ValueError`, `ConnectionError`, etc."
+  },
+  {
+    "id": "4ff08550",
+    "category": "exception_handling",
+    "severity": "medium",
+    "confidence": 0.85,
+    "file_path": "app\\self_improvement\\verifier.py",
+    "line_number": 172,
+    "description": "Broad 'except Exception' block. Consider catching specific types.",
+    "recommendation": "Use specific exception types like `ValueError`, `ConnectionError`, etc."
+  },
+  {
+    "id": "d744487f",
+    "category": "exception_handling",
+    "severity": "medium",
+    "confidence": 0.85,
+    "file_path": "app\\self_improvement\\verifier.py",
+    "line_number": 65,
+    "description": "Broad 'except Exception' block. Consider catching specific types.",
+    "recommendation": "Use specific exception types like `ValueError`, `ConnectionError`, etc."
+  },
+  {
+    "id": "95f7c863",
+    "category": "exception_handling",
+    "severity": "medium",
+    "confidence": 0.85,
+    "file_path": "app\\self_improvement\\verifier.py",
+    "line_number": 62,
+    "description": "Broad 'except Exception' block. Consider catching specific types.",
+    "recommendation": "Use specific exception types like `ValueError`, `ConnectionError`, etc."
+  },
+  {
+    "id": "6a9101f5",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\analyzer.py",
+    "line_number": null,
+    "description": "No test file found for analyzer.py.",
+    "recommendation": "Create a test file (e.g., tests/test_analyzer.py) with unit tests for analyzer.py."
+  },
+  {
+    "id": "ed126bbf",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\patcher.py",
+    "line_number": null,
+    "description": "No test file found for patcher.py.",
+    "recommendation": "Create a test file (e.g., tests/test_patcher.py) with unit tests for patcher.py."
+  },
+  {
+    "id": "f855a7a3",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\reporter.py",
+    "line_number": null,
+    "description": "No test file found for reporter.py.",
+    "recommendation": "Create a test file (e.g., tests/test_reporter.py) with unit tests for reporter.py."
+  },
+  {
+    "id": "2090dc54",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\verifier.py",
+    "line_number": null,
+    "description": "No test file found for verifier.py.",
+    "recommendation": "Create a test file (e.g., tests/test_verifier.py) with unit tests for verifier.py."
+  },
+  {
+    "id": "130a5032",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\checks\\exceptions.py",
+    "line_number": null,
+    "description": "No test file found for exceptions.py.",
+    "recommendation": "Create a test file (e.g., tests/test_exceptions.py) with unit tests for exceptions.py."
+  },
+  {
+    "id": "5a3907b1",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\checks\\files.py",
+    "line_number": null,
+    "description": "No test file found for files.py.",
+    "recommendation": "Create a test file (e.g., tests/test_files.py) with unit tests for files.py."
+  },
+  {
+    "id": "1542b5a8",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\checks\\patterns.py",
+    "line_number": null,
+    "description": "No test file found for patterns.py.",
+    "recommendation": "Create a test file (e.g., tests/test_patterns.py) with unit tests for patterns.py."
+  },
+  {
+    "id": "08d61582",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\checks\\routing.py",
+    "line_number": null,
+    "description": "No test file found for routing.py.",
+    "recommendation": "Create a test file (e.g., tests/test_routing.py) with unit tests for routing.py."
+  },
+  {
+    "id": "305b257a",
+    "category": "missing_tests",
+    "severity": "medium",
+    "confidence": 0.8,
+    "file_path": "app\\self_improvement\\checks\\workers.py",
+    "line_number": null,
+    "description": "No test file found for workers.py.",
+    "recommendation": "Create a test file (e.g., tests/test_workers.py) with unit tests for workers.py."
+  },
+  {
+    "id": "3e0ccb7e",
+    "category": "architecture",
+    "severity": "medium",
+    "confidence": 0.75,
+    "file_path": "app\\workers\\memory_worker.py",
+    "line_number": 10,
+    "description": "Function 'process_task' has cyclomatic complexity 25 (threshold: 15).",
+    "recommendation": "Consider simplifying 'process_task' or extracting helper functions."
+  },
+  {
+    "id": "440a0c55",
+    "category": "todo_fixme",
+    "severity": "low",
+    "confidence": 0.99,
+    "file_path": "app\\self_improvement\\patcher.py",
+    "line_number": 129,
+    "description": "TODO/FIXME found: # TODO: Add actual unit tests for {source_name}",
+    "recommendation": "Address this TODO/FIXME or create a task to track it."
+  }
+]

@@ -1,0 +1,1 @@
+"""Personality configuration module for Nexus."""

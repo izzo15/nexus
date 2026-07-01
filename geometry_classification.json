@@ -1,0 +1,72 @@
+{
+  "geometry_classification": "STRATIFIED \u2014 distinct worker classes occupy different regions of dP/dT space",
+  "monotonic": false,
+  "num_workers": 4,
+  "dP_separation": true,
+  "dT_separation": true,
+  "mean_dP": 20.75,
+  "mean_dT": 8.5395,
+  "total_comparisons": 16,
+  "worker_metrics": {
+    "research_worker": {
+      "mean_dP": 15.0,
+      "mean_dT": 48.111155084019195,
+      "dP_range": [
+        15.0,
+        15.0
+      ],
+      "dT_range": [
+        48.111155084019195,
+        48.111155084019195
+      ],
+      "sample_count": 1,
+      "dT_variance": 0
+    },
+    "coding_worker": {
+      "mean_dP": 30.833333333333332,
+      "mean_dT": 8.843529926796462,
+      "dP_range": [
+        21.0,
+        35.5
+      ],
+      "dT_range": [
+        0.28990486668023613,
+        16.689363031420726
+      ],
+      "sample_count": 6,
+      "dT_variance": 28.649738571173092
+    },
+    "automation_worker": {
+      "mean_dP": 15.0,
+      "mean_dT": 0.24296674234225393,
+      "dP_range": [
+        12.0,
+        17.5
+      ],
+      "dT_range": [
+        0.016592660156249998,
+        0.51021893480625
+      ],
+      "sample_count": 6,
+      "dT_variance": 0.03128994793173277
+    },
+    "data_analysis_worker": {
+      "mean_dP": 14.0,
+      "mean_dT": 11.333752865925925,
+      "dP_range": [
+        6.0,
+        18.0
+      ],
+      "dT_range": [
+        0.27567028588477355,
+        18.46169662342935
+      ],
+      "sample_count": 3,
+      "dT_variance": 62.844921240519945
+    }
+  },
+  "synthetic_baseline": {
+    "count": 509,
+    "mean_dT": 0.0025
+  }
+}

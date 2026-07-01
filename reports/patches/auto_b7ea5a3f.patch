@@ -1,0 +1,6 @@
+--- a/app\self_improvement\scheduler.py
++++ b/app\self_improvement\scheduler.py
+@@ -65 +65,2 @@
+-        except Exception as e:
++        except (ValueError, ConnectionError, TimeoutError) as e:
++            logger.error(f"Error in app\self_improvement\scheduler.py: {e}", exc_info=True)

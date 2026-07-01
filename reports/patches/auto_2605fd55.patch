@@ -1,0 +1,6 @@
+--- a/app\workers\autonomous_worker.py
++++ b/app\workers\autonomous_worker.py
+@@ -175 +175,2 @@
+-        except Exception as e:
++        except (ValueError, ConnectionError, TimeoutError) as e:
++            logger.error(f"Error in app\workers\autonomous_worker.py: {e}", exc_info=True)

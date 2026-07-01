@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus AI Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        input[type="text"] {
+            width: 70%;
+            padding: 10px;
+            margin-right: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #chatResponses, #tasksList {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+            height: 200px;
+            overflow-y: auto;
+        }
+        #audioPlayer {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Nexus AI Assistant</h1>
+
+    <div class="section">
+        <h2>Chat</h2>
+        <input type="text" id="chatInput" placeholder="Type your message here...">
+        <button id="sendChatButton">Send</button>
+        <div id="chatResponses"></div>
+    </div>
+
+    <div class="section">
+        <h2>Text-to-Speech</h2>
+        <input type="text" id="ttsInput" placeholder="Enter text to synthesize...">
+        <button id="ttsButton">Speak</button>
+        <div id="audioPlayer"></div>
+    </div>
+
+    <div class="section">
+        <h2>Task Status</h2>
+        <button id="refreshTasksButton">Refresh Tasks</button>
+        <div id="tasksList"></div>
+    </div>
+
+    <script>
+        // Chat functionality
+        document.getElementById('sendChatButton').addEventListener('click', async () => {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            if (!message) return;
+
+            try {
+                const response = await fetch('/v1/chat/', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ message, use_llm: false })
+                });
+                const data = await response.json();
+                displayChatResponse(`You: ${message}`);
+                displayChatResponse(`Nexus: Intent: ${data.intent || 'N/A'}, Worker: ${data.worker || 'N/A'}, Message: ${data.message}`);
+            } catch (error) {
+                displayChatResponse(`Error: ${error.message}`);
+            }
+            input.value = '';
+        });
+
+        function displayChatResponse(text) {
+            const chatResponses = document.getElementById('chatResponses');
+            const p = document.createElement('p');
+            p.textContent = text;
+            chatResponses.appendChild(p);
+            chatResponses.scrollTop = chatResponses.scrollHeight;
+        }
+
+        // TTS functionality
+        document.getElementById('ttsButton').addEventListener('click', async () => {
+            const input = document.getElementById('ttsInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            try {
+                const response = await fetch('/v1/tts/synthesize', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded'
+                    },
+                    body: new URLSearchParams({ text })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const audioBlob = await response.blob();
+                const audioUrl = URL.createObjectURL(audioBlob);
+                const audioPlayerDiv = document.getElementById('audioPlayer');
+                audioPlayerDiv.innerHTML = ''; // Clear previous
+                const audio = document.createElement('audio');
+                audio.controls = true;
+                audio.src = audioUrl;
+                audioPlayerDiv.appendChild(audio);
+                audio.play().catch(e => console.error('Playback failed', e));
+            } catch (error) {
+                const audioPlayerDiv = document.getElementById('audioPlayer');
+                audioPlayerDiv.innerHTML = `<p>Error: ${error.message}</p>`;
+            }
+            input.value = '';
+        });
+
+        // Tasks functionality
+        document.getElementById('refreshTasksButton').addEventListener('click', async () => {
+            try {
+                const response = await fetch('/v1/tasks/');
+                const tasks = await response.json();
+                displayTasks(tasks);
+            } catch (error) {
+                displayTasks(`Error: ${error.message}`);
+            }
+        });
+
+        function displayTasks(tasks) {
+            const tasksList = document.getElementById('tasksList');
+            tasksList.innerHTML = ''; // Clear
+            if (typeof tasks === 'string') {
+                // Error message
+                tasksList.textContent = tasks;
+                return;
+            }
+            if (tasks.length === 0) {
+                tasksList.textContent = 'No tasks found.';
+                return;
+            }
+            const ul = document.createElement('ul');
+            tasks.forEach(task => {
+                const li = document.createElement('li');
+                li.textContent = `ID: ${task.id}, Title: ${task.title || 'N/A'}, Status: ${task.status || 'N/A'}`;
+                ul.appendChild(li);
+            });
+            tasksList.appendChild(ul);
+        }
+
+        // Optionally, load tasks on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('refreshTasksButton').click();
+        });
+    </script>
+</body>
+</html>
