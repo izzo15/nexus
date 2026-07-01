@@ -12,16 +12,62 @@ A modular AI assistant platform built with FastAPI, featuring multiple workers f
 - Automatic API documentation (Swagger UI)
 - Static frontend for testing chat, TTS, and task status
 
+## Prerequisites
+
+- **Python 3.10+**
+- **Redis** server running locally (or reachable via `REDIS_URL`) — used for the task queue and memory storage
+- **Ollama** running locally with a model pulled, e.g.:
+  ```bash
+  ollama pull llama3.1:8b-instruct-q4_K_M
+  ```
+- **Node.js 18+** (only needed for the `nexus-dashboard` frontend)
+
 ## Installation
 
-```bash
-pip install -r requirements.txt
-```
+1. Clone the repo and create a virtual environment:
+   ```bash
+   git clone https://github.com/izzo15/nexus.git
+   cd nexus
+   python -m venv venv
+   venv\Scripts\activate      # Windows
+   # source venv/bin/activate  # macOS/Linux
+   ```
+2. Install Python dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Copy the environment template and adjust as needed:
+   ```bash
+   copy .env.example .env      # Windows
+   # cp .env.example .env       # macOS/Linux
+   ```
+4. Make sure Redis and Ollama are running (see Prerequisites above).
 
 ## Usage
 
+Start the API server:
+
 ```bash
 uvicorn app.main:app --reload
+```
+
+Start the background task runner and self-improvement scheduler (each in its own terminal):
+
+```bash
+python -m app.workers.task_runner
+python -m app.self_improvement.scheduler
+```
+
+On Windows, `start_nexus.bat` starts all three (API, task runner, scheduler) together, and `run_forever.py <task_runner|scheduler>` keeps a component auto-restarting.
+
+### Dashboard (optional)
+
+A React-based dashboard lives in `nexus-dashboard/`:
+
+```bash
+cd nexus-dashboard
+npm install
+npm run dev
 ```
 
 ## Testing the API and Frontend
